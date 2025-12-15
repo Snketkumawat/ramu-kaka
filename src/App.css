@@ -1,38 +1,116 @@
-.App {
+.appbar {
+  background: rgba(255, 255, 255, 1) !important;
+  backdrop-filter: blur(10px) !important;
+  box-shadow: none !important;
+  color: #1a202c !important;
+}
+
+.navbox {
+  display: flex !important;
+  flex-grow: 1 !important;
+  justify-content: center !important;
+  gap: 24px !important;
+}
+@media (max-width: 900px) {
+  .navbox {
+    display: none !important;
+  }
+}
+.navbtn {
+  font-size: 20px !important;
+  color: #475569 !important;
+  transition: all 0.3s ease !important;
+}
+.navbtn:hover {
+  text-decoration: none !important;
+  box-shadow: 0 10px 14px rgba(0, 0, 0, 0.4) !important;
+}
+.navbtn :hover::after,
+.navbtn.active::after {
+  width: 100% !important;
+}
+
+.navbtn.active {
+  color: #475569 !important;
+  font-weight: 700 !important;
+}
+
+.cmnbtn {
+  width: 150px !important;
   text-align: center;
+  display: inline-block !important;
+  padding: 8px 8px !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+  color: #1e293b !important;
+  text-decoration: none !important;
+  font-weight: 700 !important;
+  border-radius: 10px !important;
+  transition: all 0.4s ease !important;
+  backdrop-filter: blur(10px) !important;
+  border: 2px solid rgba(255, 255, 255, 0.3) !important;
+}
+.cmnbtn:hover {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2) !important;
+}
+/* Hamburger icon */
+.mobile-menu span {
+  content: "";
+  width: 28px;
+  height: 3px;
+  background: #000000;
+  margin: 4px 0;
+  transition: 0.3s;
+  border-radius: 2px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+/* HeroServices.jsx CSS */
+.card-container {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-evenly;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  width: 80%;
+  margin: auto;
+  border-radius: 15px;
+  height: auto !important;
+  padding: 60px 0 60px 0 !important;
+  background-color: rgb(71, 85, 105, 0.5) !important;
 }
 
-.App-link {
-  color: #61dafb;
+.hero-h1 {
+  text-align: center;
+  margin-bottom: 60px !important;
+  font-weight: 700 !important;
+  color: #1a202c !important;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.hero-h1 span {
+  color: #475569;
+}
+.card-box {
+  display: flex !important;
+  gap: 3rem !important;
+  margin-top: 10 !important;
+  justify-content: center !important;
+  flex-wrap: wrap !important;
+}
+
+/* CSS for LoginBox */
+
+.myControl .MuiInputLabel-root,
+.myControl .MuiInputLabel-root.Mui-focused,
+.myControl .MuiOutlinedInput-input,
+.myControl .MuiOutlinedInput-notchedOutline,
+.myControl .MuiInputAdornment-root,
+.myControl .MuiFormHelperText-root,
+.myControl .css-1qcdxk2-MuiTypography-root,
+.MuiBox-root .css-1lf1cp4-MuiTypography-root {
+  color: #ffffff !important;
+}
+
+/* .MuiOutlinedInput-notchedOutline currently cannot be used because error red will not work */
+.myControl .MuiOutlinedInput-root ,
+.myControl .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline
+{
+  border-color: white !important;
 }

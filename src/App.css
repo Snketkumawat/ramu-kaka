@@ -1,0 +1,424 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100..900&display=swap");
+
+:root {
+  /* Font sizes */
+  --fontSize55: 55px;
+  --fontSize50: 50px;
+  --fontSize40: 40px;
+  --fontSize30: 30px;
+  --fontSize24: 24px;
+  --fontSize20: 20px;
+  --fontSize18: 18px;
+  --fontSize15: 16px;
+
+  /* Radius */
+  --borderRadius20: 20px;
+  --borderRadius16: 16px;
+  --borderRadius10: 10px;
+  --borderRadius8: 8px;
+
+  /* Colors */
+  --colorGreen: #0d7a5f;
+  --colorGreen1: #0a2b14;
+  --colorGray: #1a1e1d;
+  --colorGray1: #64748b;
+  --colorGray2: #bae7ff80;
+  --colorWhite: #ffffff;
+  --coloWhite1: #efeff8;
+
+  --colorTextDark: #1a202c;
+  --colorTextMuted: #475569;
+  --colorLinkBlue: #506ca5;
+  --colorBtnBg: #f7f7ff;
+
+  /* Effects */
+  --blur10: blur(10px);
+  --transitionFast: 0.3s ease;
+  --transitionSlow: 0.4s ease;
+
+  /* Fonts */
+  --fontHeadings: "Poppins";
+  --fontAlt: "Raleway", Helvetica, sans-serif;
+}
+
+.hero-fade-up {
+  animation: fadeUp 0.8s ease-out both;
+}
+
+.hero-fade-up.delay-1 {
+  animation-delay: 0.15s;
+}
+
+.hero-fade-up.delay-2 {
+  animation-delay: 0.3s;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.IconButton {
+  background-color: var(--colorGreen) !important;
+  height: 100%;
+  width: 65px;
+  border-radius: 0px var(--borderRadius20) var(--borderRadius20) 0 !important;
+}
+.searchBox > .MuiFormControl-fullWidth,
+.searchBox .MuiOutlinedInput-root {
+  height: 100% !important;
+  outline: none !important;
+  font-size: 1rem !important;
+}
+.MuiOutlinedInput-notchedOutline {
+  border-radius: inherit;
+  border-style: solid;
+  border-width: 1px !important;
+  overflow: hidden;
+  min-width: 0%;
+  border-color: rgba(0, 0, 0, 0.23);
+}
+.searchBox .MuiOutlinedInput-notchedOutline:focus-visible,
+.searchBox .MuiOutlinedInput-notchedOutline:hover {
+  outline: none !important;
+  border: none !important;
+}
+.searchBox .MuiOutlinedInput-notchedOutline:hover {
+  border: none !important;
+  outline: none !important;
+}
+.buttonLable {
+  min-width: 100px !important;
+  font-weight: 600 !important;
+  font-size: var(--fontSize15) !important;
+  border-radius: var(--borderRadius20) !important;
+  background: var(--coloWhite1) !important;
+  color: var(--colorGreen1) !important;
+  transition: background-color var(--transitionFast) !important;
+  text-decoration: none !important;
+  padding: 12px 24px !important;
+  border-radius: var(--borderRadius20) !important;
+  white-space: nowrap !important;
+  min-width: fit-content !important;
+}
+.tabList {
+  width: 90%;
+  border-bottom: 1px solid var(--colorGreen);
+}
+.w-90 {
+  width: 90%;
+}
+.servceSection {
+  background-color: var(--colorGray2);
+  position: relative;
+  z-index: 0;
+  border-radius: var(--borderRadius16);
+  margin-top: 20px;
+  padding: 40px;
+
+  @media screen and (max-width: 425px) {
+    .css-1j74uew-MuiPaper-root-MuiCard-root {
+      height: 280px;
+    }
+  }
+}
+.servceSection .MuiBox-root {
+  border-radius: var(--borderRadius8);
+  margin-left: 80px;
+  min-height: 600px;
+  max-width: 1000px;
+  position: relative;
+  width: calc(100% - 80px);
+  z-index: 0;
+
+  @media screen and (max-width: 425px) {
+    margin-left: 0px;
+    width: 100%;
+    margin-top: 10px;
+    min-height: 250px;
+  }
+}
+.titleAss {
+  font-weight: 600 !important;
+  font-size: var(--fontSize24) !important;
+  line-height: 132% !important;
+  letter-spacing: -0.005em !important;
+  color: var(--colorGray) !important;
+}
+.titleAssSub {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+.titleAssSub span {
+  font-weight: 400 !important;
+  font-size: var(--fontSize18) !important;
+  line-height: 1.5rem !important;
+  color: var(--colorGray) !important;
+}
+.cardSection .MuiCardContent-root {
+  background-color: var(--colorWhite);
+  border-radius: 8px;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  height: 366px;
+  justify-content: space-evenly;
+  margin: auto 0;
+  padding: 32px 40px;
+  position: absolute;
+  top: 0;
+  width: 383px;
+  z-index: 1;
+
+  @media screen and (max-width: 425px) {
+    width: 85%;
+    padding: 32px 20px;
+    margin: 0 0;
+  }
+}
+
+.tabList .MuiTabs-list {
+  gap: 30px;
+}
+.tabList .MuiTab-labelIcon {
+  margin: 0;
+  font-family: var(--fontAlt);
+  font-size: var(--fontSize18);
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  line-height: 140%;
+  align-items: center;
+  display: flex;
+  flex: 40px 1 0;
+  padding-left: 8px;
+  padding-right: 8px;
+  text-wrap: balance;
+  cursor: pointer;
+  color: var(--colorGray1) !important;
+}
+.tabList .MuiTabs-indicator {
+  background-color: var(--colorGreen1);
+}
+.anchor-box a .MuiSvgIcon-root {
+  height: var(--fontSize18);
+  width: var(--fontSize18);
+  text-decoration: dotted;
+  position: relative;
+  top: 4px;
+  left: -4px;
+}
+.anchor-box a {
+  text-decoration: none;
+  color: var(--colorTextMuted) !important;
+}
+.appbar {
+  background-color: rgba(255, 255, 255, 0.5) !important;
+  backdrop-filter: var(--blur10) !important;
+  color: var(--colorTextDark) !important;
+  border-radius: var(--borderRadius20) !important;
+  box-shadow: none !important;
+  position: fixed !important;
+  top: 0 !important;
+  width: 91.5% !important;
+  height: 100px;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  justify-content: center !important;
+}
+.anchor-box a {
+  text-decoration: none;
+  color: #3f3f3f !important;
+}
+.navbox {
+  display: flex !important;
+  justify-content: center !important;
+}
+.svgIcon {
+  background-image: url("./assets/image/svg-viewer.svg");
+  padding: 40px 20px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  justify-content: flex-start !important;
+}
+@media (max-width: 900px) {
+  .navbox {
+    display: none !important;
+  }
+}
+.navbtn {
+  font-size: 20px !important;
+  color: var(--colorTextMuted) !important;
+  transition: all 0.3s ease !important;
+}
+.navbtn:hover {
+  text-decoration: none !important;
+  box-shadow: 0 10px 14px rgba(0, 0, 0, 0.4) !important;
+}
+.navbtn :hover::after,
+.navbtn.active::after {
+  width: 100% !important;
+}
+
+.navbtn.active {
+  color: #475569 !important;
+  font-weight: 700 !important;
+}
+
+.cmnbtn {
+  background: var(--colorBtnBg) !important;
+  border-radius: var(--borderRadius10) !important;
+  transition: all var(--transitionSlow) !important;
+  width: 150px;
+  text-align: center;
+  display: inline-block;
+  padding: 8px 8px !important;
+  color: #1e293b !important;
+  text-decoration: none !important;
+  font-weight: 700 !important;
+  backdrop-filter: blur(10px) !important;
+  box-shadow:
+    rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+    rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+  border: 2px solid rgba(255, 255, 255, 0.3) !important;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.cmnbtn:hover {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2) !important;
+}
+/* Hamburger icon */
+.mobile-menu span {
+  content: "";
+  width: 28px;
+  height: 3px;
+  background: #000000;
+  margin: 4px 0;
+  transition: 0.3s;
+  border-radius: 2px;
+}
+
+.card-container {
+  border-radius: var(--borderRadius20);
+  backdrop-filter: var(--blur10);
+  min-height: auto;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+  margin-top: 20px;
+  height: auto;
+  padding: 60px 15px 60px 15px;
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+@media (max-width: 600px) {
+  .card-container {
+    width: 87%;
+    padding: 20px;
+  }
+}
+
+.card-box-container {
+  width: 100%;
+  max-width: 300px;
+  height: 200px;
+  background-color: rgba(255, 255, 255, 0.694);
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 2px 0px;
+  border-radius: 18px;
+  padding: 15px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all var(--transitionFast);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-box-container:hover {
+  box-shadow:
+    rgba(0, 0, 0, 0.16) 0px 3px 6px,
+    rgba(0, 0, 0, 0.23) 0px 3px 6px;
+  background-color: rgba(255, 255, 255, 0.9);
+  transform: translateY(-5px);
+}
+
+.hero-h1 {
+  text-align: center;
+  margin-bottom: 60px !important;
+  font-weight: 700 !important;
+  color: #1a202c !important;
+}
+
+.hero-h1 span {
+  color: #475569;
+}
+.card-box {
+  display: grid;
+  width: 90% !important;
+  justify-items: center;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+/* CSS for LoginBox */
+
+@keyframes tracking-in-expand {
+  0% {
+    letter-spacing: -0.5em;
+    transform: scale(1.05);
+    opacity: 0;
+  }
+  40% {
+    opacity: 0.6;
+  }
+  100% {
+    letter-spacing: normal;
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.tracking-in-expand {
+  animation: tracking-in-expand 0.7s cubic-bezier(0.215, 0.61, 0.355, 1) both;
+}
+
+.myControl .MuiInputLabel-root,
+.myControl .MuiInputLabel-root.Mui-focused,
+.myControl .MuiOutlinedInput-input,
+.myControl .MuiOutlinedInput-notchedOutline,
+.myControl .MuiInputAdornment-root,
+.myControl .MuiFormHelperText-root,
+.myControl .css-1qcdxk2-MuiTypography-root,
+.MuiBox-root .css-1lf1cp4-MuiTypography-root {
+  color: #242424 !important;
+}
+
+/* .MuiOutlinedInput-notchedOutline currently cannot be used
+ because error red will not work */
+.myControl .MuiOutlinedInput-root,
+.myControl .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: rgb(38, 38, 38) !important;
+}
+
+/* // For How it works section */
+.cardSection .MuiCardContent-root {
+  justify-content: center !important;
+  height: 220px !important;
+}
+/* List icon  */
+.css-f87sds-MuiListItem-root {
+  align-items: flex-start !important;
+}
